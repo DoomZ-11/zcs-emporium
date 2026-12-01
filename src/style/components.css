@@ -1,14 +1,14 @@
 /* --- Header --- */
 
 .header-title {
-    font-size: 1rem;
+    font-size: 1.1rem;
     text-align: center;
 
     font-family: 'PressStart2P', monospace;
 
     color: var(--text-color-primary);
 
-    text-shadow: 0.15em 0.15em 0 var(--shadow-dark);
+    text-shadow: var(--shadow-dark) 0.15em 0.15em 0;
 
     animation: pulse-letter-spacing 8s infinite ease-in-out;
 }
@@ -20,10 +20,10 @@
 
     position: relative;
 
-    margin: 1vw 1vh 0 1vh;
+    margin: 1rem 0.5rem 0;
 
     font-family: 'PressStart2P', monospace;
-    font-size: clamp(0.75rem, 1vw, 5rem);
+    font-size: 1rem;
 
     color: var(--text-color-primary);
 
@@ -41,15 +41,14 @@
 
     position: relative;
 
-    gap: 1vh 0;    
-    padding: 1vh 0.75vw;
+    gap: 0.5rem 0;    
+    padding: 0.5rem 0.75rem;
     margin-top: var(--border-width);
 
     width: 100%;
-    height: auto;
 
-    border-top: var(--border) var(--border-width) solid;
-    border-bottom: var(--border) var(--border-width) solid;
+    border: var(--border-default);
+    border-inline: none;
 
     background: #00000025;
 
@@ -67,7 +66,7 @@
     position: relative;
 
     font-family: 'PressStart2P', monospace;
-    font-size: clamp(0.6rem, 0.75vw, 3.9rem);
+    font-size: 0.65rem;
 
     color: var(--text-color-secondary);
 
@@ -86,8 +85,6 @@
     z-index: 13;
 }
 
-
-
 .nav-link:hover {
     transform: translateX(0.75rem);
 
@@ -95,31 +92,27 @@
 }
 
 .nav-link:active {
-    transform: translateX(1rem) scale(1.1);
-
     opacity: 0.5;
 }
 
 .search-bar {
     position: relative;
 
-    padding-left: 0.5vw;
+    padding-left: 0.5rem;
     margin: 0;
 
     width: 100%;
-    min-height: 5vh;
-
-    bottom: 0;
+    height: 3.5rem;
 
     font-family: 'PressStart2P', monospace;
-    font-size: clamp(0.6rem, 0.9vw, 4.75rem);
+    font-size: 0.9rem;
 
     color: var(--text-color-secondary);
 
     text-shadow: var(--shadow-dark) 0.1rem 0.1rem 0;
     text-align: left;
 
-    border-bottom: var(--border) var(--border-width) solid;
+    border-bottom: var(--border-default);
 
     overflow-x: hidden;
 }
@@ -128,15 +121,17 @@
     display: flex;
     flex-direction: column;
 
-    padding: 1vw 1vh;
+    padding: 1rem;
 
     width: 100%;
     flex: 1;
 
     font-family: 'PressStart2P', monospace;
-    font-size: clamp(0.5rem, 0.75vw, 4rem);
+    font-size: 0.75rem;
 
     color: var(--text-color-secondary);
+
+    text-shadow: var(--shadow-dark) 0.1rem 0.1rem 0;
 
     text-align: left;
 
@@ -150,12 +145,10 @@
 
     position: relative;
 
-    margin: 1.5vh 0 1.5vh 0.75vw;
-
-    width: auto;
+    margin: 1rem;
 
     font-family: 'PressStart2P', monospace;
-    font-size: clamp(0.65rem, 0.9vw, 4.75rem);
+    font-size: 0.9rem;
 
     color: var(--text-color-primary);
 
@@ -170,10 +163,10 @@
 
     position: relative;
 
-    margin: 2.5vh 0 1vh 1vw;
+    margin: 1rem;
 
     font-family: 'PressStart2P', monospace;
-    font-size: clamp(0.6rem, 0.75vw, 3.9rem);
+    font-size: 0.6rem;
 
     color: var(--text-color-secondary);
 
@@ -184,14 +177,14 @@
 }
 
 .theme-cycle-button {
-    margin-left: 1vw;
+    margin-inline: 1rem;
 
-    width: clamp(1.5rem, 2.5vw, 12rem);
+    width: 2.5rem;
     aspect-ratio: 1;
 
     background: var(--primary);
 
-    border: var(--border) var(--border-width) solid;
+    border: var(--border-default);
 
     box-shadow: var(--shadow-dark) 0.5rem 0.5rem 0;
 
@@ -210,7 +203,7 @@
 
     width: 100%;
 
-    font-size: clamp(1.25rem, 1.5vw, 5rem);
+    font-size: 1.5rem;
     font-family: 'PressStart2P', monospace;
 
     color: var(--text-color-primary);
@@ -270,16 +263,16 @@
 .icon-image-container {
     position: relative;
 
+    inset: 1;
+
     padding: var(--border-width);
 
     width: 100%;
     aspect-ratio: 1;
 
-    inset: 1;
-
     background: #000000;
 
-    border: var(--card-border) var(--border-width) solid;
+    border: var(--border-card);
 
     box-shadow: var(--shadow-light) var(--border-width) var(--border-width) 0;
 }
@@ -299,7 +292,7 @@
     margin-top: 1em;
 
     font-family: 'PressStart2P', monospace;
-    font-size: clamp(0.5rem, 1vw, 2.5rem);
+    font-size: 1rem;
 
     color: var(--text-color-primary);
 
@@ -340,11 +333,10 @@
 
     margin: 0.75rem auto;
 
-    height: var(--border-width);
-    min-height: var(--border-width);
     width: 90%;
+    height: var(--border-width);
 
-    background: var(--border);
+    border-bottom: var(--border-default);
     
     box-shadow: var(--shadow-dark) calc(0.5 * var(--border-width)) calc(0.5 * var(--border-width));
 }
@@ -449,16 +441,17 @@
     width: 100%;
 
     background: var(--primary);
-    border-bottom: var(--border) var(--border-width) solid;
+
+    border-bottom: var(--border-default);
 
     justify-content: space-evenly;
     align-items: center;
 
     white-space: nowrap;
 
-    z-index: 155;
-
     transition: background-color 0.25s ease-out;
+
+    z-index: 155;
 }
 
 .player-header-title {
@@ -494,7 +487,7 @@
 
     background: var(--primary);
 
-    border-top: var(--border) var(--border-width) solid;
+    border-top: var(--border-default);
 
     justify-content: center;
     align-items: center;
@@ -541,7 +534,7 @@
     text-shadow: var(--shadow-dark) 0.1em 0.1em 0;
     text-align: center;
 
-    border-inline: var(--border) var(--border-width) solid;
+    border-inline: var(--border-default);
 
     background: var(--primary);
 
@@ -571,10 +564,7 @@
 .bg-layer-3 {
     position: fixed;
     
-    top: 0;
-    bottom: 0;
-    left: 0;
-    right: 0;
+    inset: 0;
 
     image-rendering: pixelated;
 

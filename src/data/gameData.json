@@ -137,17 +137,6 @@
     "isExclusive": false
   },
   {
-    "title": "Adventure Capitalist",
-    "icon": "adventurecapatalist.png",
-    "file": "adventurecapatalist.html",
-    "tags": [
-      "idle",
-      "simulation"
-    ],
-    "isFeatured": false,
-    "isExclusive": false
-  },
-  {
     "title": "A Game About Feeding a Black Hole",
     "icon": "agameaboutfeedingablackhole.png",
     "file": "agameaboutfeedingablackhole.html",
@@ -165,6 +154,37 @@
     "tags": [
       "platformer",
       "puzzle"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "A Small World Cup",
+    "icon": "asmallworldcup.png",
+    "file": "asmallworldcup.html",
+    "tags": [
+      "sports"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Adventure (Atari)",
+    "icon": "adventure_atari.png",
+    "file": "adventure_atari.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Adventure Capitalist",
+    "icon": "adventurecapatalist.png",
+    "file": "adventurecapatalist.html",
+    "tags": [
+      "idle",
+      "simulation"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -335,22 +355,22 @@
     "isExclusive": false
   },
   {
-    "title": "A Small World Cup",
-    "icon": "asmallworldcup.png",
-    "file": "asmallworldcup.html",
-    "tags": [
-      "sports"
-    ],
-    "isFeatured": false,
-    "isExclusive": false
-  },
-  {
     "title": "Asteroids",
     "icon": "asteroids.png",
     "file": "asteroids.html",
     "tags": [
       "arcade",
       "shooter"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Asteroids (Arcade)",
+    "icon": "asteroids_arcade.png",
+    "file": "asteroids_arcade.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -398,6 +418,16 @@
     "isExclusive": false
   },
   {
+    "title": "Balatro Demake",
+    "icon": "balatro.png",
+    "file": "balatro.html",
+    "tags": [
+      "roguelike"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Baldi's Basics",
     "icon": "baldisbasics.png",
     "file": "baldisbasics.html",
@@ -409,12 +439,42 @@
     "isExclusive": false
   },
   {
+    "title": "Balloon Fight (NES)",
+    "icon": "balloonfight_nes.png",
+    "file": "balloonfight_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Banjo-Kazooie (N64)",
+    "icon": "banjokazooie_n64.png",
+    "file": "banjokazooie_n64.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Bart Bash",
     "icon": "bartbash.png",
     "file": "bartbash.html",
     "tags": [
       "puzzle",
       "simulation"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Baseball (NES)",
+    "icon": "baseball_nes.png",
+    "file": "baseball_nes.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -693,6 +753,26 @@
     "isExclusive": false
   },
   {
+    "title": "BurgerTime (Arcade)",
+    "icon": "burgertime_arcade.png",
+    "file": "burgertime_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "BurgerTime (NES)",
+    "icon": "burgertime_nes.png",
+    "file": "burgertime_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Captchaware",
     "icon": "captchaware.png",
     "file": "captchaware.html",
@@ -709,6 +789,56 @@
     "tags": [
       "strategy",
       "action"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Castlevania (GB)",
+    "icon": "castlevania_gb.png",
+    "file": "castlevania_gb.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Castlevania (NES)",
+    "icon": "castlevania1_nes.png",
+    "file": "castlevania1_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Castlevania II (NES)",
+    "icon": "castlevania2_nes.png",
+    "file": "castlevania2_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Castlevania III (NES)",
+    "icon": "castlevania3_nes.png",
+    "file": "castlevania3_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Castlevania: Symphony of the Night (PSX)",
+    "icon": "castlevaniasotn_psx.png",
+    "file": "castlevaniasotn_psx.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -742,6 +872,16 @@
     "tags": [
       "puzzle",
       "simulation"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Centipede (Arcade)",
+    "icon": "centipede_arcade.png",
+    "file": "centipede_arcade.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -820,6 +960,46 @@
     "isExclusive": false
   },
   {
+    "title": "Conker's Bad Fur Day (N64)",
+    "icon": "conkersbadfurday_n64.png",
+    "file": "conkersbadfurday_n64.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Contra (Arcade)",
+    "icon": "contra_arcade.png",
+    "file": "contra_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Contra (NES)",
+    "icon": "contra_nes.png",
+    "file": "contra_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Contra Force (NES)",
+    "icon": "contraforce_nes.png",
+    "file": "contraforce_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Cookie Clicker",
     "icon": "cookieclicker.png",
     "file": "cookieclicker.html",
@@ -847,6 +1027,16 @@
     "file": "crankit.html",
     "tags": [
       "arcade"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Crash Bandicoot (PSX)",
+    "icon": "crashbandicoot_psx.png",
+    "file": "crashbandicoot_psx.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -920,6 +1110,16 @@
     "isExclusive": false
   },
   {
+    "title": "Defender (Arcade)",
+    "icon": "defender_arcade.png",
+    "file": "defender_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Deltarune",
     "icon": "deltarune.png",
     "file": "deltarune.html",
@@ -932,11 +1132,111 @@
     "isExclusive": false
   },
   {
+    "title": "Diablo (PSX)",
+    "icon": "diablo_psx.png",
+    "file": "diablo_psx.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Dig Dug (Atari)",
+    "icon": "digdug_atari.png",
+    "file": "digdug_atari.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Don't You Lecture Me",
     "icon": "dontyoulectureme.png",
     "file": "dontyoulectureme.html",
     "tags": [
       "sandbox"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Donkey Kong (Arcade)",
+    "icon": "donkeykong_arcade.png",
+    "file": "donkeykong_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Donkey Kong (NES)",
+    "icon": "donkeykong_nes.png",
+    "file": "donkeykong_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Donkey Kong 3 (Arcade)",
+    "icon": "donkeykong3_arcade.png",
+    "file": "donkeykong3_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Donkey Kong 64 (N64)",
+    "icon": "donkeykong64_n64.png",
+    "file": "donkeykong64_n64.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Donkey Kong Country (SNES)",
+    "icon": "donkeykongcountry1_snes.png",
+    "file": "donkeykongcountry1_snes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Donkey Kong Country 2 (SNES)",
+    "icon": "donkeykongcountry2_snes.png",
+    "file": "donkeykongcountry2_snes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Donkey Kong Country 3 (SNES)",
+    "icon": "donkeykongcountry3_snes.png",
+    "file": "donkeykongcountry3_snes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Donkey Kong Jr. (Arcade)",
+    "icon": "donkeykongjr_arcade.png",
+    "file": "donkeykongjr_arcade.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -963,6 +1263,76 @@
       "classic"
     ],
     "isFeatured": true,
+    "isExclusive": false
+  },
+  {
+    "title": "Doom 64 (N64)",
+    "icon": "doom64_n64.png",
+    "file": "doom64_n64.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Double Dragon (Arcade)",
+    "icon": "doubledragon1_arcade.png",
+    "file": "doubledragon1_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Double Dragon II (Arcade)",
+    "icon": "doubledragon2_arcade.png",
+    "file": "doubledragon2_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Double Dragon III (Arcade)",
+    "icon": "doubledragon3_arcade.png",
+    "file": "doubledragon3_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Dr. Mario (NES)",
+    "icon": "drmario_nes.png",
+    "file": "drmario_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Dream Emulator (PSX)",
+    "icon": "dreamemulator_psx.png",
+    "file": "dreamemulator_psx.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Duck Hunt (NES)",
+    "icon": "duckhunt_nes.png",
+    "file": "duckhunt_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
     "isExclusive": false
   },
   {
@@ -1021,6 +1391,16 @@
     "isExclusive": false
   },
   {
+    "title": "DuckTales (NES)",
+    "icon": "ducktales_nes.png",
+    "file": "ducktales_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Duke Nukem 2",
     "icon": "dukenukem2.png",
     "file": "dukenukem2.html",
@@ -1050,6 +1430,16 @@
     "file": "dumbwaystodie.html",
     "tags": [
       "arcade"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "EarthBound (SNES)",
+    "icon": "earthbound_snes.png",
+    "file": "earthbound_snes.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -1132,6 +1522,36 @@
     "isExclusive": false
   },
   {
+    "title": "Excitebike (NES)",
+    "icon": "excitebike_nes.png",
+    "file": "excitebike_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "F-Zero (SNES)",
+    "icon": "fzero1_snes.png",
+    "file": "fzero1_snes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "F-Zero 2 (SNES)",
+    "icon": "fzero2_snes.png",
+    "file": "fzero2_snes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Fallout",
     "icon": "fallout.png",
     "file": "fallout.html",
@@ -1141,6 +1561,16 @@
       "classic"
     ],
     "isFeatured": true,
+    "isExclusive": false
+  },
+  {
+    "title": "FamiDash (NES)",
+    "icon": "famidash_nes.png",
+    "file": "famidash_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
     "isExclusive": false
   },
   {
@@ -1249,6 +1679,76 @@
     "isExclusive": false
   },
   {
+    "title": "Final Fantasy (NES)",
+    "icon": "finalfantasy1_nes.png",
+    "file": "finalfantasy1_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Final Fantasy II (NES)",
+    "icon": "finalfantasy2_nes.png",
+    "file": "finalfantasy2_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Final Fantasy III (NES)",
+    "icon": "finalfantasy3_nes.png",
+    "file": "finalfantasy3_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Final Fantasy IV (SNES)",
+    "icon": "finalfantasy2_snes.png",
+    "file": "finalfantasy2_snes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Final Fantasy IX (PSX)",
+    "icon": "finalfantasy9_psx.png",
+    "file": "finalfantasy9_psx.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Final Fantasy VI (SNES)",
+    "icon": "finalfantasy6_snes.png",
+    "file": "finalfantasy6_snes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Final Fantasy VII (PSX)",
+    "icon": "finalfantasy7_psx.png",
+    "file": "finalfantasy7_psx.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Fireboy and Watergirl",
     "icon": "fireboyandwatergirl.png",
     "file": "fireboyandwatergirl.html",
@@ -1321,6 +1821,16 @@
     "isExclusive": false
   },
   {
+    "title": "Frogger (Arcade)",
+    "icon": "frogger_arcade.png",
+    "file": "frogger_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Fruit Ninja",
     "icon": "fruitninja.png",
     "file": "fruitninja.html",
@@ -1342,6 +1852,26 @@
     "isExclusive": false
   },
   {
+    "title": "Galaga (Arcade)",
+    "icon": "galaga_arcade.png",
+    "file": "galaga_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Galaga (NES)",
+    "icon": "galaga_nes.png",
+    "file": "galaga_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Gamble With Your Friends",
     "icon": "gamblewithfriends.png",
     "file": "gamblewithfriends.html",
@@ -1357,6 +1887,17 @@
     "file": "gangsterbros.html",
     "tags": [
       "platformer",
+      "action"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Generic Fighter Maybe",
+    "icon": "genericfightermaybe.png",
+    "file": "genericfightermaybe.html",
+    "tags": [
+      "arcade",
       "action"
     ],
     "isFeatured": false,
@@ -1407,32 +1948,11 @@
     "isExclusive": false
   },
   {
-    "title": "Generic Fighter Maybe",
-    "icon": "genericfightermaybe.png",
-    "file": "genericfightermaybe.html",
-    "tags": [
-      "arcade",
-      "action"
-    ],
-    "isFeatured": false,
-    "isExclusive": false
-  },
-  {
     "title": "George and the Printer",
     "icon": "georgeandtheprinter.png",
     "file": "georgeandtheprinter.html",
     "tags": [
       "puzzle"
-    ],
-    "isFeatured": false,
-    "isExclusive": false
-  },
-  {
-    "title": "Getting Over It",
-    "icon": "gettingoverit.png",
-    "file": "gettingoverit.html",
-    "tags": [
-      "platformer"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -1449,11 +1969,31 @@
     "isExclusive": false
   },
   {
+    "title": "Getting Over It",
+    "icon": "gettingoverit.png",
+    "file": "gettingoverit.html",
+    "tags": [
+      "platformer"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "God's Flesh",
     "icon": "godsflesh.png",
     "file": "godsflesh.html",
     "tags": [
       "horror"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "GoldenEye 007 (N64)",
+    "icon": "goldeneye007_n64.png",
+    "file": "goldeneye007_n64.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -1485,6 +2025,56 @@
     "file": "googlefeud.html",
     "tags": [
       "puzzle"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Gran Turismo (PSX)",
+    "icon": "granturismo1_psx.png",
+    "file": "granturismo1_psx.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Gran Turismo 2 (PSX)",
+    "icon": "granturismo2_psx.png",
+    "file": "granturismo2_psx.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Grand Theft Auto (PSX)",
+    "icon": "gta1_psx.png",
+    "file": "gta1_psx.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Grand Theft Auto 2 (GB)",
+    "icon": "gta2_gb.png",
+    "file": "gta2_gb.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Grand Theft Auto 2 (PSX)",
+    "icon": "gta2_psx.png",
+    "file": "gta2_psx.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -1543,6 +2133,16 @@
     "isExclusive": false
   },
   {
+    "title": "Gun.Smoke (NES)",
+    "icon": "gunsmoke_nes.png",
+    "file": "gunsmoke_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Half-Life 1",
     "icon": "halflife.png",
     "file": "halflife.html",
@@ -1566,6 +2166,16 @@
       "classic"
     ],
     "isFeatured": true,
+    "isExclusive": false
+  },
+  {
+    "title": "Halloween (Atari)",
+    "icon": "halloween_atari.png",
+    "file": "halloween_atari.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
     "isExclusive": false
   },
   {
@@ -1690,6 +2300,16 @@
     "isExclusive": false
   },
   {
+    "title": "I Have No Mouth and I Must Scream",
+    "icon": "ihavenomouth.png",
+    "file": "ihavenomouth.html",
+    "tags": [
+      "classic"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "I Wanna Be the Guy!",
     "icon": "iwbtg.png",
     "file": "iwbtg.html",
@@ -1697,6 +2317,16 @@
       "platformer"
     ],
     "isFeatured": true,
+    "isExclusive": false
+  },
+  {
+    "title": "Ice Climber (NES)",
+    "icon": "iceclimber_nes.png",
+    "file": "iceclimber_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
     "isExclusive": false
   },
   {
@@ -1717,16 +2347,6 @@
     "tags": [
       "idle",
       "simulation"
-    ],
-    "isFeatured": false,
-    "isExclusive": false
-  },
-  {
-    "title": "I Have No Mouth and I Must Scream",
-    "icon": "ihavenomouth.png",
-    "file": "ihavenomouth.html",
-    "tags": [
-      "classic"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -1807,12 +2427,72 @@
     "isExclusive": false
   },
   {
+    "title": "Joust (Arcade)",
+    "icon": "joust_arcade.png",
+    "file": "joust_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Kaizo Mario World (SNES)",
+    "icon": "kaizomarioworld_snes.png",
+    "file": "kaizomarioworld_snes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Karlson",
     "icon": "karlson.png",
     "file": "karlson.html",
     "tags": [
       "action",
       "shooter"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Kirby 64 (N64)",
+    "icon": "kirby64_n64.png",
+    "file": "kirby64_n64.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Kirby's Adventure (NES)",
+    "icon": "kirbysadventure_nes.png",
+    "file": "kirbysadventure_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Kirby's Dream Land (GB)",
+    "icon": "kirbysdreamland1_gb.png",
+    "file": "kirbysdreamland1_gb.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Kirby's Dream Land 2 (GB)",
+    "icon": "kirbysdreamland2_gb.png",
+    "file": "kirbysdreamland2_gb.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -1871,6 +2551,16 @@
     "isExclusive": false
   },
   {
+    "title": "LEGO Star Wars (GB)",
+    "icon": "legostarwars_gb.png",
+    "file": "legostarwars_gb.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Level Devil",
     "icon": "leveldevil.png",
     "file": "leveldevil.html",
@@ -1914,6 +2604,26 @@
     "isExclusive": false
   },
   {
+    "title": "Madden NFL (SNES)",
+    "icon": "maddenfootball_snes.png",
+    "file": "maddenfootball_snes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Madden NFL 64 (N64)",
+    "icon": "maddenfootball64_n64.png",
+    "file": "maddenfootball64_n64.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Mari0",
     "icon": "mari0.png",
     "file": "mari0.html",
@@ -1922,6 +2632,86 @@
       "puzzle"
     ],
     "isFeatured": true,
+    "isExclusive": false
+  },
+  {
+    "title": "Mario Bros. (Arcade)",
+    "icon": "mariobros_arcade.png",
+    "file": "mariobros_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Mario Bros. (NES)",
+    "icon": "mariobrosnes_nes.png",
+    "file": "mariobrosnes_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Mario Builder 64 (N64)",
+    "icon": "mariobuilder64_n64.png",
+    "file": "mariobuilder64_n64.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Mario Golf (N64)",
+    "icon": "mariogolf_n64.png",
+    "file": "mariogolf_n64.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Mario Kart 64 (N64)",
+    "icon": "mariokart64_n64.png",
+    "file": "mariokart64_n64.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Mario Odyssey 64 (N64)",
+    "icon": "marioodyssey64_n64.png",
+    "file": "marioodyssey64_n64.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Mario Paint (SNES)",
+    "icon": "mariopaint_snes.png",
+    "file": "mariopaint_snes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Mario Party (N64)",
+    "icon": "marioparty_n64.png",
+    "file": "marioparty_n64.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
     "isExclusive": false
   },
   {
@@ -1936,6 +2726,26 @@
     "isExclusive": false
   },
   {
+    "title": "Mario's Mystery Meat (SNES)",
+    "icon": "mariosmysterymeat_snes.png",
+    "file": "mariosmysterymeat_snes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Max Payne (GB)",
+    "icon": "maxpayne_gb.png",
+    "file": "maxpayne_gb.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Meatboy",
     "icon": "meatboy.png",
     "file": "meatboy.html",
@@ -1944,6 +2754,116 @@
       "action"
     ],
     "isFeatured": true,
+    "isExclusive": false
+  },
+  {
+    "title": "Mega Man (NES)",
+    "icon": "megaman1_nes.png",
+    "file": "megaman1_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Mega Man 2 (NES)",
+    "icon": "megaman2_nes.png",
+    "file": "megaman2_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Mega Man 3 (NES)",
+    "icon": "megaman3_nes.png",
+    "file": "megaman3_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Mega Man 4 (NES)",
+    "icon": "megaman4_nes.png",
+    "file": "megaman4_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Mega Man 5 (NES)",
+    "icon": "megaman5_nes.png",
+    "file": "megaman5_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Mega Man 6 (NES)",
+    "icon": "megaman6_nes.png",
+    "file": "megaman6_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Metal Gear (NES)",
+    "icon": "metalgear_nes.png",
+    "file": "metalgear_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Metal Gear Solid (PSX)",
+    "icon": "metalgearsolid_psx.png",
+    "file": "metalgearsolid_psx.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Metal Slug (Arcade)",
+    "icon": "metalslug_arcade.png",
+    "file": "metalslug_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Metroid (NES)",
+    "icon": "metroid_nes.png",
+    "file": "metroid_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Mike Tyson's Punch-Out!! (NES)",
+    "icon": "punchout_nes.png",
+    "file": "punchout_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
     "isExclusive": false
   },
   {
@@ -2050,6 +2970,66 @@
     "isExclusive": false
   },
   {
+    "title": "Missile Command (Atari)",
+    "icon": "missilecommand_atari.png",
+    "file": "missilecommand_atari.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Mortal Kombat (Arcade)",
+    "icon": "mortalkombat1_arcade.png",
+    "file": "mortalkombat1_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Mortal Kombat 2 (Arcade)",
+    "icon": "mortalkombat2_arcade.png",
+    "file": "mortalkombat2_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Mortal Kombat 3 (Arcade)",
+    "icon": "mortalkombat3_arcade.png",
+    "file": "mortalkombat3_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Mortal Kombat 4 (N64)",
+    "icon": "mortalkombat4_n64.png",
+    "file": "mortalkombat4_n64.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Mortal Kombat 4 (PSX)",
+    "icon": "mortalkombat4_psx.png",
+    "file": "mortalkombat4_psx.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Motherload",
     "icon": "motherload.png",
     "file": "motherload.html",
@@ -2128,6 +3108,16 @@
     "isExclusive": false
   },
   {
+    "title": "Ms. Pac-Man (Arcade)",
+    "icon": "mspacman_arcade.png",
+    "file": "mspacman_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "My Friend Pedro",
     "icon": "myfriendpedro.png",
     "file": "myfriendpedro.html",
@@ -2145,6 +3135,16 @@
     "tags": [
       "physics",
       "platformer"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "NBA Jam: Tournament Edition (Arcade)",
+    "icon": "nbajamte_arcade.png",
+    "file": "nbajamte_arcade.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -2223,12 +3223,52 @@
     "isExclusive": false
   },
   {
+    "title": "Pac-Man (Arcade)",
+    "icon": "pacman_arcade.png",
+    "file": "pacman_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Pac-Man (NES)",
+    "icon": "pacman_nes.png",
+    "file": "pacman_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Pacman - Horror",
     "icon": "pacmanhorror.png",
     "file": "pacmanhorror.html",
     "tags": [
       "horror",
       "arcade"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Paper Mario (N64)",
+    "icon": "papermario_n64.png",
+    "file": "papermario_n64.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "PaRappa the Rapper (PSX)",
+    "icon": "parappatherapper_psx.png",
+    "file": "parappatherapper_psx.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -2300,6 +3340,46 @@
     "isExclusive": false
   },
   {
+    "title": "Pepsiman (PSX)",
+    "icon": "pepsiman_psx.png",
+    "file": "pepsiman_psx.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Persona (PSX)",
+    "icon": "persona1_psx.png",
+    "file": "persona1_psx.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Persona 2 (PSX)",
+    "icon": "persona2_psx.png",
+    "file": "persona2_psx.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "PICO-8 Celeste",
+    "icon": "celeste.png",
+    "file": "celeste.html",
+    "tags": [
+      "platformer"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "PikuNiku",
     "icon": "pikuniku.png",
     "file": "pikuniku.html",
@@ -2311,11 +3391,21 @@
     "isExclusive": false
   },
   {
-    "title": "PICO-8 Celeste",
-    "icon": "celeste.png",
-    "file": "celeste.html",
+    "title": "Pinball (NES)",
+    "icon": "pinball_nes.png",
+    "file": "pinball_nes.html",
     "tags": [
-      "platformer"
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Pitfall! (Atari)",
+    "icon": "pitfall_atari.png",
+    "file": "pitfall_atari.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -2342,6 +3432,17 @@
     "isExclusive": false
   },
   {
+    "title": "Plants vs. Zombies",
+    "icon": "pvz.png",
+    "file": "pvz.html",
+    "tags": [
+      "action",
+      "arcade"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Please, Don't Touch Anything",
     "icon": "pleasedonttouchanything.png",
     "file": "pleasedonttouchanything.html",
@@ -2353,11 +3454,171 @@
     "isExclusive": false
   },
   {
+    "title": "Pokemon Blue (GB)",
+    "icon": "pokemonblue_gb.png",
+    "file": "pokemonblue_gb.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Pokemon Crystal (GB)",
+    "icon": "pokemoncrystal_gb.png",
+    "file": "pokemoncrystal_gb.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Pokemon Emerald (GB)",
+    "icon": "pokemonemerald_gb.png",
+    "file": "pokemonemerald_gb.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Pokemon FireRed (GB)",
+    "icon": "pokemonfirered_gb.png",
+    "file": "pokemonfirered_gb.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Pokemon Gold (GB)",
+    "icon": "pokemongold_gb.png",
+    "file": "pokemongold_gb.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Pokemon Green (GB)",
+    "icon": "pokemongreen_gb.png",
+    "file": "pokemongreen_gb.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Pokemon Mystery Dungeon (GB)",
+    "icon": "pokemonmysterydungeon_gb.png",
+    "file": "pokemonmysterydungeon_gb.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Pokemon Pinball (GB)",
+    "icon": "pokemonpinball_gb.png",
+    "file": "pokemonpinball_gb.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Pokemon Red (GB)",
+    "icon": "pokemonred_gb.png",
+    "file": "pokemonred_gb.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Pokemon Ruby (GB)",
+    "icon": "pokemonruby_gb.png",
+    "file": "pokemonruby_gb.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Pokemon Sapphire (GB)",
+    "icon": "pokemonsapphire_gb.png",
+    "file": "pokemonsapphire_gb.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Pokemon Silver (GB)",
+    "icon": "pokemonsilver_gb.png",
+    "file": "pokemonsilver_gb.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Pokemon Stadium (N64)",
+    "icon": "pokemonstadium1_n64.png",
+    "file": "pokemonstadium1_n64.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Pokemon Stadium 2 (N64)",
+    "icon": "pokemonstadium2_n64.png",
+    "file": "pokemonstadium2_n64.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Pokemon Yellow (GB)",
+    "icon": "pokemonyellow_gb.png",
+    "file": "pokemonyellow_gb.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Polytrack",
     "icon": "polytrack.png",
     "file": "polytrack.html",
     "tags": [
       "racing"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Portal (N64)",
+    "icon": "portal_n64.png",
+    "file": "portal_n64.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -2387,6 +3648,16 @@
     "isExclusive": true
   },
   {
+    "title": "Pro Wrestling (NES)",
+    "icon": "prowrestling_nes.png",
+    "file": "prowrestling_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Protektor",
     "icon": "protektor.png",
     "file": "protektor.html",
@@ -2394,6 +3665,16 @@
       "shooter",
       "arcade",
       "action"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Punch-Out!! (Arcade)",
+    "icon": "punchout_arcade.png",
+    "file": "punchout_arcade.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -2409,12 +3690,21 @@
     "isExclusive": false
   },
   {
-    "title": "Plants vs. Zombies",
-    "icon": "pvz.png",
-    "file": "pvz.html",
+    "title": "Q*bert (Arcade)",
+    "icon": "qbert_arcade.png",
+    "file": "qbert_arcade.html",
     "tags": [
-      "action",
-      "arcade"
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Q*bert (Atari)",
+    "icon": "qbert_atari.png",
+    "file": "qbert_atari.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -2429,6 +3719,26 @@
       "classic"
     ],
     "isFeatured": true,
+    "isExclusive": false
+  },
+  {
+    "title": "Quake 2 (N64)",
+    "icon": "quake2_n64.png",
+    "file": "quake2_n64.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Quake 2 (PSX)",
+    "icon": "quake2_psx.png",
+    "file": "quake2_psx.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
     "isExclusive": false
   },
   {
@@ -2498,6 +3808,17 @@
     "isExclusive": false
   },
   {
+    "title": "Re-run",
+    "icon": "rerun.png",
+    "file": "rerun.html",
+    "tags": [
+      "action",
+      "platformer"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Red Handed",
     "icon": "redhanded.png",
     "file": "redhanded.html",
@@ -2508,12 +3829,51 @@
     "isExclusive": false
   },
   {
-    "title": "Re-run",
-    "icon": "rerun.png",
-    "file": "rerun.html",
+    "title": "Resident Evil (PSX)",
+    "icon": "residentevil1_psx.png",
+    "file": "residentevil1_psx.html",
     "tags": [
-      "action",
-      "platformer"
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Resident Evil 2 (Disc 1) (PSX)",
+    "icon": "residentevil2d1_psx.png",
+    "file": "residentevil2d1_psx.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Resident Evil 2 (Disc 2) (PSX)",
+    "icon": "residentevil2d2_psx.png",
+    "file": "residentevil2d2_psx.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Resident Evil 2 (N64)",
+    "icon": "residentevil2_n64.png",
+    "file": "residentevil2_n64.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Resident Evil 3 (PSX)",
+    "icon": "residentevil3_psx.png",
+    "file": "residentevil3_psx.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -2557,6 +3917,16 @@
     "file": "rhythmh.html",
     "tags": [
       "rhythm"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Road Runner (NES)",
+    "icon": "roadrunner_nes.png",
+    "file": "roadrunner_nes.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -2634,6 +4004,17 @@
     "isExclusive": false
   },
   {
+    "title": "S.P.L.I.T",
+    "icon": "split.png",
+    "file": "split.html",
+    "tags": [
+      "strategy",
+      "horror"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Sandboxels",
     "icon": "sandboxels.png",
     "file": "sandboxels.html",
@@ -2676,12 +4057,52 @@
     "isExclusive": false
   },
   {
+    "title": "Silent Hill (PSX)",
+    "icon": "silenthill_psx.png",
+    "file": "silenthill_psx.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "SimCity 64 (N64)",
+    "icon": "simcity64_n64.png",
+    "file": "simcity64_n64.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Skate or Die! (NES)",
+    "icon": "skateordie_nes.png",
+    "file": "skateordie_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Slope",
     "icon": "slope.png",
     "file": "slope.html",
     "tags": [
       "platformer",
       "action"
+    ],
+    "isFeatured": true,
+    "isExclusive": false
+  },
+  {
+    "title": "Super Smash Bros. Remix (N64)",
+    "icon": "smashremix_n64.png",
+    "file": "smashremix_n64.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": true,
     "isExclusive": false
@@ -2728,12 +4149,32 @@
     "isExclusive": false
   },
   {
+    "title": "Soccer (NES)",
+    "icon": "soccer_nes.png",
+    "file": "soccer_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Soccer Random",
     "icon": "soccerrandom.png",
     "file": "soccerrandom.html",
     "tags": [
       "sports",
       "arcade"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "South Park (N64)",
+    "icon": "southpark_n64.png",
+    "file": "southpark_n64.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -2750,12 +4191,51 @@
     "isExclusive": false
   },
   {
-    "title": "S.P.L.I.T",
-    "icon": "split.png",
-    "file": "split.html",
+    "title": "Spider-Man (PSX)",
+    "icon": "spiderman_psx.png",
+    "file": "spiderman_psx.html",
     "tags": [
-      "strategy",
-      "horror"
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Spy Hunter (NES)",
+    "icon": "spyhunter_nes.png",
+    "file": "spyhunter_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Star Fox (SNES)",
+    "icon": "starfox1_snes.png",
+    "file": "starfox1_snes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Star Fox 2 (SNES)",
+    "icon": "starfox2_snes.png",
+    "file": "starfox2_snes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Star Fox 64 (N64)",
+    "icon": "starfox64_n64.png",
+    "file": "starfox64_n64.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -2782,6 +4262,186 @@
     "isExclusive": false
   },
   {
+    "title": "Street Fighter (Arcade)",
+    "icon": "streetfighter1_arcade.png",
+    "file": "streetfighter1_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Street Fighter II (Arcade)",
+    "icon": "streetfighter2_arcade.png",
+    "file": "streetfighter2_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Super 3D Noah's Ark (SNES)",
+    "icon": "supernoahsark3d_snes.png",
+    "file": "supernoahsark3d_snes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Super C (NES)",
+    "icon": "superc_nes.png",
+    "file": "superc_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Super Diagonal Mario 2 (SNES)",
+    "icon": "superdiagonalmario2_snes.png",
+    "file": "superdiagonalmario2_snes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Super Mario 64 (N64)",
+    "icon": "supermario64_n64.png",
+    "file": "supermario64_n64.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Super Mario All-Stars (SNES)",
+    "icon": "supermarioallstars_snes.png",
+    "file": "supermarioallstars_snes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Super Mario Bros. (NES)",
+    "icon": "supermario1_nes.png",
+    "file": "supermario1_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Super Mario Bros. 2 (NES)",
+    "icon": "supermario2us_nes.png",
+    "file": "supermario2us_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Super Mario Bros. 3 (NES)",
+    "icon": "supermario3_nes.png",
+    "file": "supermario3_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Super Mario Bros.: The Lost Levels (NES)",
+    "icon": "mariolostlevels_nes.png",
+    "file": "mariolostlevels_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Super Mario Kart (SNES)",
+    "icon": "supermariokart_snes.png",
+    "file": "supermariokart_snes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": true,
+    "isExclusive": false
+  },
+  {
+    "title": "Super Mario RPG (SNES)",
+    "icon": "supermariorpg_snes.png",
+    "file": "supermariorpg_snes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Super Mario World (SNES)",
+    "icon": "supermarioworld1_snes.png",
+    "file": "supermarioworld1_snes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Super Metroid (SNES)",
+    "icon": "supermetroid_snes.png",
+    "file": "supermetroid_snes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Super Punch-Out!! (Arcade)",
+    "icon": "superpunchout_arcade.png",
+    "file": "superpunchout_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Super Punch-Out!! (SNES)",
+    "icon": "superpunchout_snes.png",
+    "file": "superpunchout_snes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Super Smash Bros. (N64)",
+    "icon": "supersmashbros_n64.png",
+    "file": "supersmashbros_n64.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Superhot",
     "icon": "superhot.png",
     "file": "superhot.html",
@@ -2803,12 +4463,62 @@
     "isExclusive": false
   },
   {
+    "title": "Tecmo Bowl (NES)",
+    "icon": "tecmobowl_nes.png",
+    "file": "tecmobowl_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Teenage Mutant Ninja Turtles (Arcade)",
+    "icon": "tmnt1_arcade.png",
+    "file": "tmnt1_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Teenage Mutant Ninja Turtles 2 (Arcade)",
+    "icon": "tmnt2_arcade.png",
+    "file": "tmnt2_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Tempest (Arcade)",
+    "icon": "tempest_arcade.png",
+    "file": "tempest_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Temple Run 2",
     "icon": "templerun2.png",
     "file": "templerun2.html",
     "tags": [
       "arcade",
       "action"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Tennis (NES)",
+    "icon": "tennis_nes.png",
+    "file": "tennis_nes.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -2826,12 +4536,82 @@
     "isExclusive": false
   },
   {
+    "title": "Tetris (NES)",
+    "icon": "tetris_nes.png",
+    "file": "tetris_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "The Cloverpit",
     "icon": "cloverpit.png",
     "file": "cloverpit.html",
     "tags": [
       "roguelike",
       "horror"
+    ],
+    "isFeatured": true,
+    "isExclusive": false
+  },
+  {
+    "title": "The Immortal (NES)",
+    "icon": "theimmortal_nes.png",
+    "file": "theimmortal_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "The Legend of Zelda (NES)",
+    "icon": "loz_nes.png",
+    "file": "loz_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "The Legend of Zelda: A Link to the Past (SNES)",
+    "icon": "lozlinktothepast_snes.png",
+    "file": "lozlinktothepast_snes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "The Legend of Zelda: Link's Awakening (GB)",
+    "icon": "lozlinksawakening_gb.png",
+    "file": "lozlinksawakening_gb.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "The Legend of Zelda: Majora's Mask (N64)",
+    "icon": "lozmajorasmask_n64.png",
+    "file": "lozmajorasmask_n64.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": true,
+    "isExclusive": false
+  },
+  {
+    "title": "The Legend of Zelda: Ocarina of Time (N64)",
+    "icon": "lozocarinaoftime_n64.png",
+    "file": "lozocarinaoftime_n64.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": true,
     "isExclusive": false
@@ -2845,6 +4625,16 @@
       "classic"
     ],
     "isFeatured": true,
+    "isExclusive": false
+  },
+  {
+    "title": "The Simpsons (Arcade)",
+    "icon": "simpsonsarcade_arcade.png",
+    "file": "simpsonsarcade_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
     "isExclusive": false
   },
   {
@@ -2892,12 +4682,42 @@
     "isExclusive": false
   },
   {
+    "title": "Tom Clancy's Rainbow Six (PSX)",
+    "icon": "rainbowsix_psx.png",
+    "file": "rainbowsix_psx.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Tomb of the Mask",
     "icon": "tombofthemask.png",
     "file": "tombofthemask.html",
     "tags": [
       "arcade",
       "action"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Tony Hawk's Pro Skater (PSX)",
+    "icon": "tonyhawksproskater_psx.png",
+    "file": "tonyhawksproskater_psx.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Tony Hawk's Pro Skater 2 (GB)",
+    "icon": "tonyhawkskater2_gb.png",
+    "file": "tonyhawkskater2_gb.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -2945,6 +4765,26 @@
     "isExclusive": false
   },
   {
+    "title": "Twisted Metal (PSX)",
+    "icon": "twistedmetal1_psx.png",
+    "file": "twistedmetal1_psx.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Twisted Metal 2 (PSX)",
+    "icon": "twistedmetal2_psx.png",
+    "file": "twistedmetal2_psx.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "ULTRAKILL",
     "icon": "ultrakill.png",
     "file": "ultrakill.html",
@@ -2978,6 +4818,16 @@
     "isExclusive": false
   },
   {
+    "title": "Volleyball (NES)",
+    "icon": "volleyball_nes.png",
+    "file": "volleyball_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Vortex",
     "icon": "vortex.png",
     "file": "vortex.html",
@@ -2988,11 +4838,31 @@
     "isExclusive": false
   },
   {
+    "title": "VS. Super Mario Bros. (Arcade)",
+    "icon": "vssmb_arcade.png",
+    "file": "vssmb_arcade.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "VVVVVV",
     "icon": "vvvvvv.png",
     "file": "vvvvvv.html",
     "tags": [
       "platformer"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "WarioWare, Inc. (GB)",
+    "icon": "wariowareinc_gb.png",
+    "file": "wariowareinc_gb.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": false,
     "isExclusive": false
@@ -3052,6 +4922,16 @@
     "isExclusive": false
   },
   {
+    "title": "Wrecking Crew (NES)",
+    "icon": "wreckingcrew_nes.png",
+    "file": "wreckingcrew_nes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Xor",
     "icon": "xor.png",
     "file": "xor.html",
@@ -3062,11 +4942,41 @@
     "isExclusive": false
   },
   {
+    "title": "Yars' Revenge (Atari)",
+    "icon": "yarsrevenge_atari.png",
+    "file": "yarsrevenge_atari.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
     "title": "Yohoho.io",
     "icon": "yohohoio.png",
     "file": "yohohoio.html",
     "tags": [
       "action"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "Yoshi's Island (SNES)",
+    "icon": "supermarioworld2_snes.png",
+    "file": "supermarioworld2_snes.html",
+    "tags": [
+      "retro"
+    ],
+    "isFeatured": false,
+    "isExclusive": false
+  },
+  {
+    "title": "The Legend of Zelda: The Adventure of Link (NES)",
+    "icon": "loztheadventureoflink_nes.png",
+    "file": "loztheadventureoflink_nes.html",
+    "tags": [
+      "retro"
     ],
     "isFeatured": false,
     "isExclusive": false

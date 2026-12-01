@@ -24,11 +24,13 @@
     --primary: #000000;
     --secondary: #000000;
 
-    --border: #838383;
-    --card-border: #aaaaaa;
+    --border-default: #838383 var(--border-width) solid;
+    --border-card: #aaaaaa var(--border-width) solid;
 
     /* Background */
     --bg-color: #000000;
+
+    --overlay-color: #000000aa;
 
     /* Element Scale */
     --bg-scale: 2048px;

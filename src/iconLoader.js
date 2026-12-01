@@ -1,7 +1,7 @@
 import { getGames } from "./gameData.js";
 import { openLauncherWindow, setCurrentGame } from "./gameLauncher.js";
 
-const MAX_RETRIES = 3;
+const MAX_RETRIES = 8;
 const RETRY_DELAY = 1000;
 
 let iconData = [];

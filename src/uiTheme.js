@@ -1,10 +1,12 @@
 const themes = [
-    { color: "#004059", name: "Ocean Blue" },
+    { color: "#002b3d", name: "Ocean Blue" },
     { color: "#00065a", name: "Navy Blue" },
     { color: "#3e0044", name: "Mystic Purple" },
     { color: "#005932", name: "Emerald Green" },
     { color: "#590000", name: "Crimson Red" },
     { color: "#5c4004", name: "Burnished Orange" },
+    { color: "#aa2d2d", name: "Bubblegum Red" },
+    { color: "#3c2daa", name: "Cornflower Blue" },
     { color: "#404040", name: "Titanium Grey" },
     { color: "#202020", name: "Phantom Grey" },
     { color: "#000000", name: "Abyss Black" }
